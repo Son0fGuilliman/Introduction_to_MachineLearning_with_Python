@@ -1,0 +1,16 @@
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+matplotlib>=3.9
+scikit-learn>=1.8
+mglearn==0.2.0
+jupyter
+ipython
+pillow
+imageio
+joblib
+graphviz
+nltk>=3.9
+spacy>=3.8
+# spaCy English model (used in chapter 7):
+# python -m spacy download en_core_web_sm
